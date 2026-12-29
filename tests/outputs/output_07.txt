@@ -1,0 +1,12 @@
+=== PARSED TRANSACTIONS ===
+1. [UNKNOWN] | Amount:  100.00 USD (  8,700.00 KGS) | Note: Transfer [Warning: Missing type]
+2. [UNKNOWN] | Amount:  300.00 KGS (    300.00 KGS) | Note: Money [Warning: Missing type]
+3. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: taxi
+4. [INCOME]  | Amount:   70.00 EUR (  6,650.00 KGS) | Note: gift
+5. [EXPENSE] | Amount: 20000.00 KGS ( 20,000.00 KGS) | Note: salary to assistant
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:     6,650.00 KGS
+Total Outcome:   24,350.00 KGS
+Net Balance:    -17,700.00 KGS
+Skipped/Flagged Entries: 2

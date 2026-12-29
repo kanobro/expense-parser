@@ -1,0 +1,13 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME]  | Amount:  100.00 USD (  8,700.00 KGS) | Note: gift
+2. [INCOME]  | Amount:  100.00 EUR (  9,500.00 KGS) | Note: gift
+3. [INCOME]  | Amount: 1000.00 RUB (    950.00 KGS) | Note: gift
+4. [INCOME]  | Amount: 1000.00 KGS (  1,000.00 KGS) | Note: gift
+5. [INCOME]  | Amount:   10.00 USD (    870.00 KGS) | Note: cashback
+6. [INCOME]  | Amount:  500.00 KGS (    500.00 KGS) | Note: refund
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:    21,520.00 KGS
+Total Outcome:        0.00 KGS
+Net Balance:    +21,520.00 KGS
+Skipped/Flagged Entries: 0

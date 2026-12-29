@@ -1,0 +1,13 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: business lunch
+2. [INCOME]  | Amount:  300.00 EUR ( 28,500.00 KGS) | Note: web design
+3. [UNKNOWN] | Amount:  100.00 KGS (    100.00 KGS) | Note: street musician [Warning: Missing type]
+4. [EXPENSE] | Amount:    4.50 USD (    391.50 KGS) | Note: Coffee
+5. [EXPENSE] | Amount: 18000.00 KGS ( 18,000.00 KGS) | Note: Monthly rent
+6. [INCOME]  | Amount: 4000.00 KGS (  4,000.00 KGS) | Note: October stipend
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:    32,500.00 KGS
+Total Outcome:   22,741.50 KGS
+Net Balance:     +9,758.50 KGS
+Skipped/Flagged Entries: 1
