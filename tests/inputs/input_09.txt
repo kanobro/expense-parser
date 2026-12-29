@@ -1,0 +1,8 @@
+# TEMPLATE: [TYPE] [AMOUNT] [CURRENCY] - [NOTE]
+Paid 50 USD - business lunch
+Received 300 EUR - web design
+Gave 100 KGS - street musician
+Coffee -4.50$
+# TEMPLATE: [NOTE] | [AMOUNT] [CURRENCY] | [TYPE]
+Monthly rent | 18000 KGS | expense
+October stipend | 4000 som | income

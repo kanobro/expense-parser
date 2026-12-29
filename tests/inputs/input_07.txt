@@ -1,0 +1,5 @@
+Transfer 100 USD
+Money 300 KGS
+- 50 USD taxi
++ 70 EUR gift
+Paid salary 20000 KGS to assistant
