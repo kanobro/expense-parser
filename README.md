@@ -4,7 +4,7 @@ A Python console program that reads messy financial messages (bank SMS, receipts
 
 ## Links
 
-- **Presentation:** ADD_PRESENTATION_LINK_HERE
+- **Presentation:** [Google Slides](https://docs.google.com/presentation/d/13obO55xwaAJFzdA4tn_tcyF664fbyZl9NDoVw6HIpbs/edit?usp=sharing)
 - **Video walkthrough (20 min):** ADD_VIDEO_LINK_HERE
 
 ## How to Run
